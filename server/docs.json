@@ -1,0 +1,42 @@
+[
+    {
+        "title": "Reset Password",
+        "content": "Users can reset their password by navigating to Settings > Security > Reset Password. You will receive a verification email to confirm the password change. The new password must be at least 8 characters long and include one uppercase letter, one number, and one special character."
+    },
+    {
+        "title": "Refund Policy",
+        "content": "Refunds are allowed within 7 days of purchase. To request a refund, go to Orders > Select Order > Request Refund. Refunds are processed within 3-5 business days and credited back to the original payment method."
+    },
+    {
+        "title": "Account Setup",
+        "content": "To create a new account, click 'Sign Up' on the homepage. Enter your email address, create a password, and verify your email. You can also sign up using Google or GitHub OAuth. After verification, complete your profile by adding your name and profile picture."
+    },
+    {
+        "title": "Billing & Subscription",
+        "content": "We offer three plans: Free, Pro ($9.99/month), and Enterprise ($29.99/month). You can upgrade or downgrade your plan anytime from Settings > Billing. Annual subscriptions receive a 20% discount. Payment methods accepted include credit cards, debit cards, and PayPal."
+    },
+    {
+        "title": "Two-Factor Authentication",
+        "content": "Enable two-factor authentication (2FA) from Settings > Security > Two-Factor Authentication. You can use an authenticator app (Google Authenticator, Authy) or receive SMS codes. 2FA adds an extra layer of security to your account."
+    },
+    {
+        "title": "Data Export",
+        "content": "You can export all your data by going to Settings > Privacy > Export Data. The export will be generated as a ZIP file containing your profile information, activity logs, and uploaded content. The download link will be sent to your registered email within 24 hours."
+    },
+    {
+        "title": "Contact Support",
+        "content": "For further assistance, you can reach our support team via email at support@example.com or through the in-app live chat available Monday to Friday, 9 AM to 6 PM EST. Enterprise customers have access to 24/7 priority support."
+    },
+    {
+        "title": "API Access",
+        "content": "API access is available on Pro and Enterprise plans. Generate your API key from Settings > Developer > API Keys. The API supports RESTful endpoints with JSON responses. Rate limits are 100 requests/minute for Pro and 1000 requests/minute for Enterprise."
+    },
+    {
+        "title": "Privacy Settings",
+        "content": "Manage your privacy settings from Settings > Privacy. You can control who sees your profile, activity status, and shared content. You can also opt out of analytics tracking and marketing emails from the same page."
+    },
+    {
+        "title": "Notifications",
+        "content": "Customize your notification preferences from Settings > Notifications. You can enable or disable email notifications, push notifications, and in-app alerts for different event types including mentions, replies, and system updates."
+    }
+]
