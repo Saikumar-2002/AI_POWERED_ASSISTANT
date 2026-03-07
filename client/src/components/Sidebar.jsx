@@ -2,6 +2,12 @@ import React from 'react';
 import './Sidebar.css';
 
 function Sidebar({ sessions, activeSessionId, onSelectSession, onNewChat }) {
+
+    console.log("sessions",sessions);
+    console.log("activeSessionId",activeSessionId);
+
+    const[Deletepopup,setDeletepopup]=React.useState(false);
+    const[FinalSessions,setFinalSessions]=React.useState(sessions);
     const formatDate = (dateStr) => {
         if (!dateStr) return '';
         const date = new Date(dateStr + 'Z');
@@ -18,6 +24,14 @@ function Sidebar({ sessions, activeSessionId, onSelectSession, onNewChat }) {
         return date.toLocaleDateString();
     };
 
+    const DeleteChat=()=>{
+        // Implement delete chat logic here
+       let res= sessions.filter(session=>session.id!==activeSessionId);
+       console.log("Filtered sessions:", res);
+       setFinalSessions(res);
+       setDeletepopup(false);
+    }
+
     return (
         <aside className="sidebar">
             <div className="sidebar-header">
@@ -25,7 +39,7 @@ function Sidebar({ sessions, activeSessionId, onSelectSession, onNewChat }) {
                     <svg viewBox="0 0 24 24" fill="currentColor">
                         <path d="M21 10.975V8a2 2 0 0 0-2-2h-6V4.688c.305-.274.5-.668.5-1.11a1.5 1.5 0 0 0-3 0c0 .442.195.836.5 1.11V6H5a2 2 0 0 0-2 2v2.998l-.072.005A.999.999 0 0 0 2 12v2a1 1 0 0 0 1 1v5a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1.025zM9 13.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm6 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z" />
                     </svg>
-                    <span>Support AI</span>
+                    <span> SKY Support AI</span>
                 </div>
                 <button className="new-chat-button" onClick={onNewChat} title="New Chat">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -38,10 +52,10 @@ function Sidebar({ sessions, activeSessionId, onSelectSession, onNewChat }) {
 
             <div className="sidebar-sessions">
                 <div className="sessions-label">Conversations</div>
-                {sessions.length === 0 ? (
+                {FinalSessions.length === 0 ? (
                     <div className="no-sessions">No conversations yet</div>
                 ) : (
-                    sessions.map((session) => (
+                    FinalSessions.map((session) => (
                         <button
                             key={session.id}
                             className={`session-item ${session.id === activeSessionId ? 'active' : ''}`}
@@ -56,10 +70,21 @@ function Sidebar({ sessions, activeSessionId, onSelectSession, onNewChat }) {
                                 </span>
                                 <span className="session-time">{formatDate(session.lastUpdated)}</span>
                             </div>
+                            <div className='delete-conversations' onClick={()=>setDeletepopup(true)}>...</div>
                         </button>
                     ))
                 )}
             </div>
+            {Deletepopup && (
+                <div className='delete'>
+                    <span className='delete-text'>Are you sure you want to delete this conversation?</span>
+                    <br></br>
+                    <div style={{padding:"10px"}}>
+                    <button className='delete-button' onClick={()=>{DeleteChat()}}>Delete</button>
+                    <button className='cancel-button' onClick={()=>setDeletepopup(false)}>Cancel</button>
+                    </div>
+                </div>
+            )}
 
             <div className="sidebar-footer">
                 <div className="footer-badge">

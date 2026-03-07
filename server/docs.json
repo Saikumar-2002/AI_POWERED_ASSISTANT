@@ -38,5 +38,47 @@
     {
         "title": "Notifications",
         "content": "Customize your notification preferences from Settings > Notifications. You can enable or disable email notifications, push notifications, and in-app alerts for different event types including mentions, replies, and system updates."
-    }
+    },
+    
+  {
+    "title": "Why do cats stare at humans?",
+    "content": "Cats often stare at humans because they are curious, waiting for food, or trying to understand what their human is doing. Sometimes they are just judging your life choices."
+  },
+  {
+    "title": "Why is pizza so addictive?",
+    "content": "Pizza combines fat, carbs, and salt in a perfect way that triggers your brain's reward system. Also, melted cheese has magical powers."
+  },
+  {
+    "title": "Why do we yawn?",
+    "content": "Yawning helps cool down the brain and increase alertness. But if you are yawning right now, it might also be because someone else yawned."
+  },
+  {
+    "title": "Why do we talk to pets like babies?",
+    "content": "Humans naturally use a higher-pitched voice with pets because it helps create emotional bonding. Also because pets are adorable."
+  },
+  {
+    "title": "Why do socks disappear in the washing machine?",
+    "content": "Scientists haven't confirmed it yet, but many people believe washing machines secretly eat socks as a snack."
+  },
+  {
+    "title": "Why do we laugh at our own jokes?",
+    "content": "Sometimes we laugh at our own jokes because we think they are funny. Sometimes it's just confidence."
+  },
+  {
+    "title": "Why does time go faster when you're having fun?",
+    "content": "When you're engaged and enjoying something, your brain pays less attention to tracking time, making it feel like it passes faster."
+  },
+  {
+    "title": "Why do we crave junk food at night?",
+    "content": "Late at night your brain releases hormones that increase cravings, especially for sugary and salty foods."
+  },
+  {
+    "title": "Why do we forget why we entered a room?",
+    "content": "This happens because your brain resets context when you pass through a doorway. It is called the 'doorway effect'."
+  },
+  {
+    "title": "Why do dogs tilt their heads?",
+    "content": "Dogs tilt their heads to better hear sounds or understand human speech. Sometimes they just want to look extra cute."
+  }
+
 ]
